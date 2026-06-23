@@ -1,6 +1,6 @@
 # Hi 👋 I'm Huu Quan
 
-Backend Developer specializing in .NET
+Backend .NET Developer with experience in building enterprise applications.
 
 ## Technologies
 
@@ -26,3 +26,9 @@ Backend Developer specializing in .NET
 
 - Email: viphuy12@gmail.com
 - Phone: 0378452231
+
+## 📊 GitHub Stats
+
+![Huu Quan's GitHub stats](https://github-readme-stats.vercel.app/api?username=huuquandev&show_icons=true)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=huuquandev&layout=compact)
